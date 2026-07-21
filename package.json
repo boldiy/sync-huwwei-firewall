@@ -1,0 +1,27 @@
+{
+  "name": "sync-huawei-firewall",
+  "version": "1.0.0",
+  "description": "自动获取公网 IP 并同步到华为云安全组",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/boldiy/sync-huwwei-firewall.git"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "list-projects": "node list-projects.js",
+    "list-security-groups": "node index.js",
+    "update-ip": "node update-remote-ip.js",
+    "list-ip-rules": "node update-remote-ip.js --list",
+    "sync-my-ip": "node sync-my-ip.js",
+    "watch-my-ip": "node watch-my-ip.js"
+  },
+  "dependencies": {
+    "@huaweicloud/huaweicloud-sdk-core": "^3.1.167",
+    "@huaweicloud/huaweicloud-sdk-iam": "^3.1.167",
+    "@huaweicloud/huaweicloud-sdk-vpc": "^3.1.167",
+    "dotenv": "^16.4.5",
+    "uuid": "^9.0.0"
+  }
+}
